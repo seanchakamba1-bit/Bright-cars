@@ -1,4 +1,6 @@
 # Bright-cars
+## SEAN CHAKAMBA
+## EMAIL:seanchakamba1@gmail.com
 ## This project analyzes a car sales dataset using SQL to extract meaningful business insights. The focus is on understanding profitability, pricing trends, regional performance, and overall revenue patterns across different car makes and models.
 
 ## The final output is a structured dataset combined with multiple analytical SQL queries that support data-driven decision-making.
